@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dharika | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7ff;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#4f46e5,#7c3aed,#06b6d4);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2rem;
+    color:#4f46e5;
+    margin-bottom:30px;
+    position:relative;
+}
+
+.section-title::after{
+    content:'';
+    width:80px;
+    height:4px;
+    background:#06b6d4;
+    display:block;
+    margin:10px auto;
+    border-radius:10px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    margin-bottom:25px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.about p{
+    text-align:justify;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:linear-gradient(135deg,#6366f1,#06b6d4);
+    color:white;
+    padding:15px;
+    text-align:center;
+    border-radius:12px;
+    font-weight:600;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.project-card h3{
+    color:#4f46e5;
+    margin-bottom:10px;
+}
+
+.timeline li{
+    margin-bottom:15px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    text-decoration:none;
+    color:white;
+    background:#4f46e5;
+    padding:12px 25px;
+    border-radius:30px;
+    display:inline-block;
+    margin-top:15px;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+.highlight{
+    color:#4f46e5;
+    font-weight:600;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Dharika</h1>
+    <p>Computer Science Engineering Student | Full Stack Developer | AI Enthusiast | Problem Solver</p>
+</header>
+
+<div class="container">
+
+    <!-- About -->
+    <section>
+        <h2 class="section-title">About Me</h2>
+        <div class="card about">
+            <p>
+                Hello! I'm <span class="highlight">Dharika</span>, a passionate Computer Science Engineering student currently pursuing my 
+                <strong>2nd Year B.E. CSE</strong> at <strong>SRM Madurai College for Engineering and Technology</strong>. 
+                I am deeply interested in Software Engineering, Full Stack Web Development, Artificial Intelligence, and emerging technologies.
+                I enjoy building innovative solutions, solving real-world problems through technology, and continuously expanding my knowledge in software development.
+                My goal is to become a skilled software engineer who creates impactful digital products that improve people's lives.
+            </p>
+        </div>
+    </section>
+
+    <!-- Career Objective -->
+    <section>
+        <h2 class="section-title">Career Objective</h2>
+        <div class="card">
+            <p>
+                To secure a challenging position in the software industry where I can utilize my technical skills, creativity, and problem-solving abilities to contribute to organizational success. I aspire to work on innovative projects involving Full Stack Development, Artificial Intelligence, and Data Science while continuously learning new technologies and growing as a professional software engineer.
+            </p>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section>
+        <h2 class="section-title">Education</h2>
+        <div class="card">
+            <h3>B.E. Computer Science and Engineering</h3>
+            <p><strong>SRM Madurai College for Engineering and Technology</strong></p>
+            <p>Currently Studying - 2nd Year</p>
+            <p>Focused Areas: Software Engineering, Web Development, Artificial Intelligence, Database Systems, Data Structures & Algorithms.</p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section>
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills">
+            <div class="skill">HTML5</div>
+            <div class="skill">CSS3</div>
+            <div class="skill">Python</div>
+            <div class="skill">Java</div>
+            <div class="skill">MongoDB</div>
+            <div class="skill">Full Stack Development</div>
+            <div class="skill">Artificial Intelligence</div>
+            <div class="skill">Problem Solving</div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section>
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects">
+
+            <div class="project-card">
+                <h3>AI Chatbot Assistant</h3>
+                <p>
+                    Developed an intelligent chatbot using Python and AI concepts capable of answering user queries and providing automated assistance.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Student Management System</h3>
+                <p>
+                    Created a web-based student management platform for managing student records, attendance, and academic information efficiently.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                    Designed and developed a responsive personal portfolio showcasing skills, education, certifications, and projects using HTML and CSS.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Online Course Recommendation System</h3>
+                <p>
+                    Built a recommendation system using machine learning concepts to suggest courses based on student interests and learning history.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Internships & Courses -->
+    <section>
+        <h2 class="section-title">Internships & Certifications</h2>
+
+        <div class="card">
+            <ul class="timeline">
+                <li>✔ Artificial Intelligence Internship</li>
+                <li>✔ Machine Learning Fundamentals Certification</li>
+                <li>✔ Data Science Essentials Training</li>
+                <li>✔ Python Programming Certification</li>
+                <li>✔ Data Visualization using Matplotlib</li>
+                <li>✔ Web Development Bootcamp</li>
+                <li>✔ Introduction to MongoDB Database Management</li>
+                <li>✔ Problem Solving and Programming Workshop</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Strengths -->
+    <section>
+        <h2 class="section-title">Strengths</h2>
+
+        <div class="card">
+            <ul>
+                <li>Strong Analytical and Problem-Solving Skills</li>
+                <li>Quick Learner and Self-Motivated</li>
+                <li>Team Collaboration and Leadership</li>
+                <li>Passion for Emerging Technologies</li>
+                <li>Creative Thinking and Innovation</li>
+                <li>Good Communication Skills</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section>
+        <h2 class="section-title">Contact</h2>
+
+        <div class="card contact">
+            <p><strong>Name:</strong> Dharika</p>
+            <p><strong>College:</strong> SRM Madurai College for Engineering and Technology</p>
+            <p><strong>Department:</strong> Computer Science Engineering</p>
+            <p><strong>Email:</strong> yourmail@example.com</p>
+            <p><strong>Phone:</strong> +91 XXXXX XXXXX</p>
+
+            <a href="#">Connect With Me</a>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Dharika | Full Stack Developer | AI Enthusiast</p>
+</footer>
+
+</body>
+</html>
